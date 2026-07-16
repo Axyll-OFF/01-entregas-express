@@ -1,16 +1,19 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>01 Entregas EXPRESS | Rápido. Seguro. Ponto final.</title>
-    <meta name="description" content="A nº 1 em Logística Rápida em Irecê. A 01 Entregas EXPRESS conecta sua empresa aos melhores motoboys com tecnologia e confiança.">
-    
+    <meta name="description"
+        content="A nº 1 em Logística Rápida em Irecê. A 01 Entregas EXPRESS conecta sua empresa aos melhores motoboys com tecnologia e confiança.">
+
     <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-    
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
     <style>
         :root {
             --brand-primary: #F97316;
@@ -60,7 +63,10 @@
         }
 
         /* Typography */
-        h1, h2, h3, h4 {
+        h1,
+        h2,
+        h3,
+        h4 {
             line-height: 1.2;
             font-weight: 700;
             letter-spacing: -0.02em;
@@ -117,7 +123,7 @@
             transform: translate(-50%, -50%);
             width: 140%;
             height: 140%;
-            background: radial-gradient(circle, rgba(249,115,22,0.25) 0%, rgba(249,115,22,0) 65%);
+            background: radial-gradient(circle, rgba(249, 115, 22, 0.25) 0%, rgba(249, 115, 22, 0) 65%);
             border-radius: 50%;
             z-index: -2;
             animation: glow-breathe 4.5s ease-in-out infinite 0.8s;
@@ -131,10 +137,10 @@
             width: 80px;
             height: 1px;
             background: transparent;
-            box-shadow: 
-                -20px -12px 0 0px rgba(249,115,22,0.4),
-                -10px 0px 0 0px rgba(249,115,22,0.6),
-                -30px 12px 0 0px rgba(249,115,22,0.3);
+            box-shadow:
+                -20px -12px 0 0px rgba(249, 115, 22, 0.4),
+                -10px 0px 0 0px rgba(249, 115, 22, 0.6),
+                -30px 12px 0 0px rgba(249, 115, 22, 0.3);
             z-index: -1;
             transform: translateY(-50%);
             animation: speed-lines-anim 0.5s ease-out 0.2s forwards;
@@ -165,7 +171,7 @@
         }
 
         .logo-interaction img {
-            height: 48px;
+            height: 90px;
             width: auto;
             object-fit: contain;
             display: block;
@@ -178,7 +184,7 @@
             margin-left: 8px;
             letter-spacing: -0.05em;
         }
-        
+
         .logo-interaction .logo-text span {
             color: var(--brand-primary);
         }
@@ -189,7 +195,7 @@
             left: -100%;
             width: 50%;
             height: 140%;
-            background: linear-gradient(to right, rgba(255,255,255,0) 0%, rgba(255,255,255,0.8) 50%, rgba(255,255,255,0) 100%);
+            background: linear-gradient(to right, rgba(255, 255, 255, 0) 0%, rgba(255, 255, 255, 0.8) 50%, rgba(255, 255, 255, 0) 100%);
             transform: skewX(-20deg);
             z-index: 10;
             animation: shine-pass 1.2s cubic-bezier(0.4, 0, 0.2, 1) 0.3s forwards;
@@ -203,6 +209,7 @@
                 transform: scale(1.05) translate3d(0, -3px, 0) rotate(2deg);
                 filter: drop-shadow(0 8px 16px rgba(249, 115, 22, 0.25));
             }
+
             .logo-wrapper:hover .logo-shine-effect {
                 animation: none;
                 left: -100%;
@@ -217,25 +224,67 @@
         }
 
         @keyframes logo-entrance-anim {
-            0% { transform: scale(0.9); opacity: 0; }
-            100% { transform: scale(1); opacity: 1; }
+            0% {
+                transform: scale(0.9);
+                opacity: 0;
+            }
+
+            100% {
+                transform: scale(1);
+                opacity: 1;
+            }
         }
+
         @keyframes shine-pass {
-            0% { left: -100%; }
-            100% { left: 200%; }
+            0% {
+                left: -100%;
+            }
+
+            100% {
+                left: 200%;
+            }
         }
+
         @keyframes speed-lines-anim {
-            0% { opacity: 0; transform: translateY(-50%) translateX(20px); }
-            30% { opacity: 1; }
-            100% { opacity: 0; transform: translateY(-50%) translateX(-80px); }
+            0% {
+                opacity: 0;
+                transform: translateY(-50%) translateX(20px);
+            }
+
+            30% {
+                opacity: 1;
+            }
+
+            100% {
+                opacity: 0;
+                transform: translateY(-50%) translateX(-80px);
+            }
         }
+
         @keyframes glow-breathe {
-            0%, 100% { opacity: 0.4; transform: translate(-50%, -50%) scale(1); }
-            50% { opacity: 0.7; transform: translate(-50%, -50%) scale(1.1); }
+
+            0%,
+            100% {
+                opacity: 0.4;
+                transform: translate(-50%, -50%) scale(1);
+            }
+
+            50% {
+                opacity: 0.7;
+                transform: translate(-50%, -50%) scale(1.1);
+            }
         }
+
         @keyframes logo-continuous-float {
-            0%, 100% { transform: translate3d(0, 0, 0); }
-            50% { transform: translate3d(0, -3px, 0); }
+
+            0%,
+            100% {
+                transform: translate3d(0, 0, 0);
+            }
+
+            50% {
+                transform: translate3d(0, -3px, 0);
+            }
         }
 
 
@@ -348,7 +397,9 @@
             margin-bottom: 24px;
         }
 
-        .hero-badge span { margin-right: 8px; }
+        .hero-badge span {
+            margin-right: 8px;
+        }
 
         .hero-content h1 {
             font-size: 4rem;
@@ -405,7 +456,7 @@
             width: 100%;
             max-width: 500px;
             animation: float 6s ease-in-out infinite;
-            filter: drop-shadow(0 20px 40px rgba(0,0,0,0.15));
+            filter: drop-shadow(0 20px 40px rgba(0, 0, 0, 0.15));
         }
 
         .hero-visual-bg {
@@ -415,7 +466,7 @@
             transform: translate(-50%, -50%);
             width: 400px;
             height: 400px;
-            background: linear-gradient(135deg, var(--brand-primary) 0%, rgba(249,115,22,0.2) 100%);
+            background: linear-gradient(135deg, var(--brand-primary) 0%, rgba(249, 115, 22, 0.2) 100%);
             border-radius: 50%;
             filter: blur(60px);
             opacity: 0.3;
@@ -428,7 +479,7 @@
             backdrop-filter: blur(10px);
             padding: 16px 24px;
             border-radius: var(--radius-md);
-            box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
             z-index: 3;
             display: flex;
             align-items: center;
@@ -437,9 +488,18 @@
             font-size: 0.9rem;
         }
 
-        .fe-1 { top: 20%; right: 0; animation: float 5s ease-in-out infinite 1s; }
-        .fe-2 { bottom: 20%; left: -20px; animation: float 7s ease-in-out infinite 2s; }
-        
+        .fe-1 {
+            top: 20%;
+            right: 0;
+            animation: float 5s ease-in-out infinite 1s;
+        }
+
+        .fe-2 {
+            bottom: 20%;
+            left: -20px;
+            animation: float 7s ease-in-out infinite 2s;
+        }
+
         .fe-icon {
             width: 40px;
             height: 40px;
@@ -453,8 +513,15 @@
         }
 
         @keyframes float {
-            0%, 100% { transform: translateY(0); }
-            50% { transform: translateY(-15px); }
+
+            0%,
+            100% {
+                transform: translateY(0);
+            }
+
+            50% {
+                transform: translateY(-15px);
+            }
         }
 
         /* Services Bento Grid */
@@ -492,7 +559,7 @@
             display: flex;
             flex-direction: column;
             justify-content: space-between;
-            border: 1px solid rgba(0,0,0,0.03);
+            border: 1px solid rgba(0, 0, 0, 0.03);
             transition: var(--transition);
             position: relative;
             overflow: hidden;
@@ -502,7 +569,7 @@
         .bento-card:hover {
             transform: translateY(-5px);
             background: #fff;
-            box-shadow: 0 20px 40px rgba(0,0,0,0.05);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.05);
             border-color: rgba(249, 115, 22, 0.3);
         }
 
@@ -523,10 +590,21 @@
             transform: scaleX(1);
         }
 
-        .bento-1 { grid-column: span 7; }
-        .bento-2 { grid-column: span 5; }
-        .bento-3 { grid-column: span 5; }
-        .bento-4 { grid-column: span 7; }
+        .bento-1 {
+            grid-column: span 7;
+        }
+
+        .bento-2 {
+            grid-column: span 5;
+        }
+
+        .bento-3 {
+            grid-column: span 5;
+        }
+
+        .bento-4 {
+            grid-column: span 7;
+        }
 
         .bento-icon {
             width: 60px;
@@ -539,8 +617,15 @@
             margin-bottom: 24px;
         }
 
-        .icon-orange { background: rgba(249, 115, 22, 0.1); color: var(--brand-primary); }
-        .icon-dark { background: var(--bg-base); color: var(--text-light); }
+        .icon-orange {
+            background: rgba(249, 115, 22, 0.1);
+            color: var(--brand-primary);
+        }
+
+        .icon-dark {
+            background: var(--bg-base);
+            color: var(--text-light);
+        }
 
         .bento-card h3 {
             font-size: 1.5rem;
@@ -568,14 +653,14 @@
             padding: 32px;
             background: #fff;
             border-radius: var(--radius-md);
-            box-shadow: 0 4px 20px rgba(0,0,0,0.03);
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.03);
             transition: var(--transition);
             text-align: left;
         }
 
         .feature-item:hover {
             transform: translateY(-8px);
-            box-shadow: 0 12px 30px rgba(0,0,0,0.08);
+            box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
         }
 
         .feature-icon {
@@ -688,11 +773,11 @@
             position: relative;
             width: 100%;
             height: 500px;
-            background-image: radial-gradient(rgba(255,255,255,0.1) 1px, transparent 1px);
+            background-image: radial-gradient(rgba(255, 255, 255, 0.1) 1px, transparent 1px);
             background-size: 40px 40px;
             border-radius: var(--radius-lg);
             margin-top: 60px;
-            border: 1px solid rgba(255,255,255,0.05);
+            border: 1px solid rgba(255, 255, 255, 0.05);
         }
 
         .map-center {
@@ -726,8 +811,15 @@
         }
 
         @keyframes pulse-ring {
-            0% { transform: scale(0.5); opacity: 1; }
-            100% { transform: scale(3); opacity: 0; }
+            0% {
+                transform: scale(0.5);
+                opacity: 1;
+            }
+
+            100% {
+                transform: scale(3);
+                opacity: 0;
+            }
         }
 
         .city-tag {
@@ -762,10 +854,25 @@
         }
 
         /* Absolute positioning for surrounding cities */
-        .city-1 { top: 20%; left: 30%; }
-        .city-2 { top: 30%; right: 25%; }
-        .city-3 { bottom: 25%; left: 35%; }
-        .city-4 { bottom: 35%; right: 30%; }
+        .city-1 {
+            top: 20%;
+            left: 30%;
+        }
+
+        .city-2 {
+            top: 30%;
+            right: 25%;
+        }
+
+        .city-3 {
+            bottom: 25%;
+            left: 35%;
+        }
+
+        .city-4 {
+            bottom: 35%;
+            right: 30%;
+        }
 
         /* Testimonials */
         .testimonials {
@@ -783,7 +890,7 @@
             scrollbar-width: none;
             -ms-overflow-style: none;
         }
-        
+
         .carousel::-webkit-scrollbar {
             display: none;
         }
@@ -794,8 +901,8 @@
             padding: 40px;
             border-radius: var(--radius-lg);
             scroll-snap-align: center;
-            box-shadow: 0 10px 30px rgba(0,0,0,0.03);
-            border: 1px solid rgba(0,0,0,0.02);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.03);
+            border: 1px solid rgba(0, 0, 0, 0.02);
         }
 
         .stars-review {
@@ -842,14 +949,19 @@
             color: var(--text-light);
             text-align: center;
             position: relative;
-            background-image: linear-gradient(135deg, rgba(255,255,255,0.1) 25%, transparent 25%, transparent 50%, rgba(255,255,255,0.1) 50%, rgba(255,255,255,0.1) 75%, transparent 75%, transparent);
+            background-image: linear-gradient(135deg, rgba(255, 255, 255, 0.1) 25%, transparent 25%, transparent 50%, rgba(255, 255, 255, 0.1) 50%, rgba(255, 255, 255, 0.1) 75%, transparent 75%, transparent);
             background-size: 40px 40px;
             animation: bg-move 30s linear infinite;
         }
 
         @keyframes bg-move {
-            0% { background-position: 0 0; }
-            100% { background-position: 400px 400px; }
+            0% {
+                background-position: 0 0;
+            }
+
+            100% {
+                background-position: 400px 400px;
+            }
         }
 
         .cta-content {
@@ -882,12 +994,12 @@
             border-radius: 50px;
             gap: 16px;
             transition: var(--transition);
-            box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
         }
 
         .btn-white-massive:hover {
             transform: translateY(-5px) scale(1.02);
-            box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
             color: var(--brand-primary-hover);
         }
 
@@ -918,7 +1030,9 @@
             display: block;
         }
 
-        .footer-logo span { color: var(--brand-primary); }
+        .footer-logo span {
+            color: var(--brand-primary);
+        }
 
         .footer-desc {
             color: #9CA3AF;
@@ -935,7 +1049,7 @@
             width: 40px;
             height: 40px;
             border-radius: 50%;
-            background: rgba(255,255,255,0.1);
+            background: rgba(255, 255, 255, 0.1);
             display: flex;
             align-items: center;
             justify-content: center;
@@ -951,7 +1065,9 @@
             list-style: none;
         }
 
-        .footer-links li { margin-bottom: 12px; }
+        .footer-links li {
+            margin-bottom: 12px;
+        }
 
         .footer-links a {
             color: #9CA3AF;
@@ -966,7 +1082,7 @@
         .footer-bottom {
             text-align: center;
             padding-top: 30px;
-            border-top: 1px solid rgba(255,255,255,0.1);
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
             color: #6B7280;
             font-size: 0.9rem;
         }
@@ -1020,55 +1136,123 @@
 
         /* Responsive */
         @media (max-width: 1024px) {
-            .hero-grid { grid-template-columns: 1fr; text-align: center; }
-            .hero-actions { justify-content: center; }
-            .hero-visual { height: 400px; margin-top: 40px; }
-            .social-proof { justify-content: center; }
-            .fe-1, .fe-2 { display: none; }
-            
-            .bento-1, .bento-2, .bento-3, .bento-4 { grid-column: span 12; }
-            .features-grid { grid-template-columns: repeat(2, 1fr); }
-            
-            .timeline-wrapper { flex-direction: column; align-items: center; gap: 40px;}
-            .timeline-line { display: none; }
-            .timeline-step { width: 100%; }
-            
-            .footer-grid { grid-template-columns: 1fr 1fr; }
+            .hero-grid {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+
+            .hero-actions {
+                justify-content: center;
+            }
+
+            .hero-visual {
+                height: 400px;
+                margin-top: 40px;
+            }
+
+            .social-proof {
+                justify-content: center;
+            }
+
+            .fe-1,
+            .fe-2 {
+                display: none;
+            }
+
+            .bento-1,
+            .bento-2,
+            .bento-3,
+            .bento-4 {
+                grid-column: span 12;
+            }
+
+            .features-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .timeline-wrapper {
+                flex-direction: column;
+                align-items: center;
+                gap: 40px;
+            }
+
+            .timeline-line {
+                display: none;
+            }
+
+            .timeline-step {
+                width: 100%;
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr 1fr;
+            }
         }
 
         @media (max-width: 768px) {
-            .nav-links, .header .btn { display: none; }
-            .mobile-menu-btn { display: block; }
-            .hero-content h1 { font-size: 2.8rem; }
-            .cta-content h2 { font-size: 2.5rem; }
-            .btn-white-massive { font-size: 1rem; padding: 16px 24px; }
-            .features-grid { grid-template-columns: 1fr; }
-            .footer-grid { grid-template-columns: 1fr; gap: 40px; }
-            
-            .logo-interaction img { height: 40px; }
-            .logo-interaction .logo-text { font-size: 1.2rem; }
+
+            .nav-links,
+            .header .btn {
+                display: none;
+            }
+
+            .mobile-menu-btn {
+                display: block;
+            }
+
+            .hero-content h1 {
+                font-size: 2.8rem;
+            }
+
+            .cta-content h2 {
+                font-size: 2.5rem;
+            }
+
+            .btn-white-massive {
+                font-size: 1rem;
+                padding: 16px 24px;
+            }
+
+            .features-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+
+            .logo-interaction img {
+                height: 65px;
+            }
+
+            .logo-interaction .logo-text {
+                font-size: 1.2rem;
+            }
         }
     </style>
 </head>
+
 <body>
 
     <!-- Header -->
     <header class="header" id="header">
         <div class="container nav-content">
-            
+
             <!-- LOGO: Fully animated as requested -->
             <a href="#" class="logo-wrapper" aria-label="Home">
                 <div class="logo-glow-bg"></div>
                 <div class="logo-speed-lines"></div>
-                
+
                 <div class="logo-entrance">
                     <div class="logo-float">
                         <div class="logo-interaction">
                             <!-- Substitute with user's specific logo PNG -->
-                            <img src="./logo.png" alt="01 Entregas EXPRESS Logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='inline-block';">
+                            <img src="./logo.png" alt="01 Entregas EXPRESS Logo"
+                                onerror="this.style.display='none'; this.nextElementSibling.style.display='inline-block';">
                             <!-- Text fallback in case logo.png is missing -->
                             <span class="logo-text" style="display:none;">01 <span>EXPRESS</span></span>
-                            
+
                             <div class="logo-shine-effect"></div>
                         </div>
                     </div>
@@ -1100,7 +1284,8 @@
                         <span>🟧</span> A nº 1 em Logística Rápida em Irecê
                     </div>
                     <h1>Sua entrega no destino em <span>minutos</span>. Rápido. Seguro. Ponto final.</h1>
-                    <p>A 01 Entregas EXPRESS conecta sua empresa ou sua necessidade pessoal aos melhores motoboys de Irecê com tecnologia, fluidez e confiança absoluta.</p>
+                    <p>A 01 Entregas EXPRESS conecta sua empresa ou sua necessidade pessoal aos melhores motoboys de
+                        Irecê com tecnologia, fluidez e confiança absoluta.</p>
                     <div class="hero-actions">
                         <button class="btn btn-primary">
                             <i class="fab fa-whatsapp"></i> Chamar Agora
@@ -1117,8 +1302,10 @@
                 <div class="hero-visual animate-on-scroll" style="transition-delay: 0.2s;">
                     <div class="hero-visual-bg"></div>
                     <!-- Placeholder for the modern 3D motoboy illustration -->
-                    <img src="https://images.unsplash.com/photo-1616423640778-28d1b53229bd?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Motoboy Moderno em Movimento" class="hero-visual-img" style="border-radius: 20px; object-fit: cover; height: 100%;">
-                    
+                    <img src="https://images.unsplash.com/photo-1616423640778-28d1b53229bd?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                        alt="Motoboy Moderno em Movimento" class="hero-visual-img"
+                        style="border-radius: 20px; object-fit: cover; height: 100%;">
+
                     <!-- Parallax Elements -->
                     <div class="floating-element fe-1">
                         <div class="fe-icon"><i class="fas fa-box-open"></i></div>
@@ -1143,22 +1330,26 @@
                     <div class="bento-card bento-1 animate-on-scroll">
                         <div class="bento-icon icon-orange"><i class="fas fa-store"></i></div>
                         <h3>Delivery E-commerce</h3>
-                        <p>Acelere as vendas da sua loja online ou física com entregas no mesmo dia. Integração perfeita com sua operação atual com coletas programadas.</p>
+                        <p>Acelere as vendas da sua loja online ou física com entregas no mesmo dia. Integração perfeita
+                            com sua operação atual com coletas programadas.</p>
                     </div>
                     <div class="bento-card bento-2 animate-on-scroll" style="transition-delay: 0.1s;">
                         <div class="bento-icon icon-dark"><i class="fas fa-key"></i></div>
                         <h3>Express Pessoal</h3>
-                        <p>Esqueceu as chaves? Precisa enviar um documento agora? Coleta e entrega imediata na porta da sua casa.</p>
+                        <p>Esqueceu as chaves? Precisa enviar um documento agora? Coleta e entrega imediata na porta da
+                            sua casa.</p>
                     </div>
                     <div class="bento-card bento-3 animate-on-scroll" style="transition-delay: 0.2s;">
                         <div class="bento-icon icon-dark"><i class="fas fa-briefcase-medical"></i></div>
                         <h3>Farmácia & Saúde</h3>
-                        <p>Entrega urgente de medicamentos e insumos médicos com os devidos cuidados sanitários e agilidade máxima.</p>
+                        <p>Entrega urgente de medicamentos e insumos médicos com os devidos cuidados sanitários e
+                            agilidade máxima.</p>
                     </div>
                     <div class="bento-card bento-4 animate-on-scroll" style="transition-delay: 0.3s;">
                         <div class="bento-icon icon-orange"><i class="fas fa-building"></i></div>
                         <h3>Corporate / B2B</h3>
-                        <p>Terceirização logística para sua empresa. Transporte de malotes contábeis, faturamento mensal, contratos e rotinas administrativas seguras.</p>
+                        <p>Terceirização logística para sua empresa. Transporte de malotes contábeis, faturamento
+                            mensal, contratos e rotinas administrativas seguras.</p>
                     </div>
                 </div>
             </div>
@@ -1171,22 +1362,26 @@
                     <div class="feature-item animate-on-scroll">
                         <div class="feature-icon"><i class="fas fa-broadcast-tower"></i></div>
                         <h3>Rastreamento Real-Time</h3>
-                        <p>Acompanhe o trajeto do seu pedido no mapa, sabendo exatamente a previsão de chegada no destino.</p>
+                        <p>Acompanhe o trajeto do seu pedido no mapa, sabendo exatamente a previsão de chegada no
+                            destino.</p>
                     </div>
                     <div class="feature-item animate-on-scroll" style="transition-delay: 0.1s;">
                         <div class="feature-icon"><i class="fas fa-shield-alt"></i></div>
                         <h3>Segurança Total</h3>
-                        <p>Nossa frota de motoboys é rigorosamente verificada, treinada e padronizada para transmitir profissionalismo.</p>
+                        <p>Nossa frota de motoboys é rigorosamente verificada, treinada e padronizada para transmitir
+                            profissionalismo.</p>
                     </div>
                     <div class="feature-item animate-on-scroll" style="transition-delay: 0.2s;">
                         <div class="feature-icon"><i class="fas fa-hand-holding-usd"></i></div>
                         <h3>Preço Justo</h3>
-                        <p>Tarifas transparentes, calculadas milimetricamente por rota. Sem taxas ocultas, sem surpresas no fim da corrida.</p>
+                        <p>Tarifas transparentes, calculadas milimetricamente por rota. Sem taxas ocultas, sem surpresas
+                            no fim da corrida.</p>
                     </div>
                     <div class="feature-item animate-on-scroll" style="transition-delay: 0.3s;">
                         <div class="feature-icon"><i class="fas fa-headset"></i></div>
                         <h3>Atendimento Humano</h3>
-                        <p>Nada de robôs confusos. Tem um problema? Nosso suporte via WhatsApp resolve em instantes, operado por pessoas daqui.</p>
+                        <p>Nada de robôs confusos. Tem um problema? Nosso suporte via WhatsApp resolve em instantes,
+                            operado por pessoas daqui.</p>
                     </div>
                 </div>
             </div>
@@ -1257,9 +1452,11 @@
                 <div class="carousel animate-on-scroll">
                     <div class="testimonial-card">
                         <div class="stars-review">★★★★★</div>
-                        <p class="review-text">"A 01 salvou nossa operação de delivery nos fins de semana. A velocidade impressiona os nossos clientes."</p>
+                        <p class="review-text">"A 01 salvou nossa operação de delivery nos fins de semana. A velocidade
+                            impressiona os nossos clientes."</p>
                         <div class="reviewer">
-                            <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=100&q=80" alt="Cláudia" class="reviewer-img">
+                            <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=100&q=80"
+                                alt="Cláudia" class="reviewer-img">
                             <div class="reviewer-info">
                                 <h5>Cláudia Matos</h5>
                                 <p>Proprietária, Sabor in Box</p>
@@ -1268,9 +1465,11 @@
                     </div>
                     <div class="testimonial-card">
                         <div class="stars-review">★★★★★</div>
-                        <p class="review-text">"Abandonamos o correio local para contratos urgentes. O motoboy coleta em 10 minutos e a assinatura volta na hora."</p>
+                        <p class="review-text">"Abandonamos o correio local para contratos urgentes. O motoboy coleta em
+                            10 minutos e a assinatura volta na hora."</p>
                         <div class="reviewer">
-                            <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?w=100&q=80" alt="Roberto" class="reviewer-img">
+                            <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?w=100&q=80"
+                                alt="Roberto" class="reviewer-img">
                             <div class="reviewer-info">
                                 <h5>Roberto Alcântara</h5>
                                 <p>Sócio, Alcântara Advocacia</p>
@@ -1279,9 +1478,11 @@
                     </div>
                     <div class="testimonial-card">
                         <div class="stars-review">★★★★★</div>
-                        <p class="review-text">"Sexta-feira chuvosa, nenhum motoboy avulso queria rodar. A 01 despachou um parceiro equipado que garantiu nossas joias entregues em segurança."</p>
+                        <p class="review-text">"Sexta-feira chuvosa, nenhum motoboy avulso queria rodar. A 01 despachou
+                            um parceiro equipado que garantiu nossas joias entregues em segurança."</p>
                         <div class="reviewer">
-                            <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?w=100&q=80" alt="Mariana" class="reviewer-img">
+                            <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?w=100&q=80"
+                                alt="Mariana" class="reviewer-img">
                             <div class="reviewer-info">
                                 <h5>Mariana Silva</h5>
                                 <p>Gerente B2C, Gold Imports</p>
@@ -1296,7 +1497,8 @@
         <section class="cta-section">
             <div class="container cta-content animate-on-scroll">
                 <h2>Pronto para elevar o nível da sua entrega?</h2>
-                <p>Não perca tempo com amadores, chame a 01 Entregas EXPRESS agora e sinta a diferença que a tecnologia faz na pontualidade.</p>
+                <p>Não perca tempo com amadores, chame a 01 Entregas EXPRESS agora e sinta a diferença que a tecnologia
+                    faz na pontualidade.</p>
                 <a href="#" class="btn-white-massive">
                     <i class="fab fa-whatsapp"></i>
                     Solicitar Motoboy Imediato
@@ -1310,8 +1512,16 @@
         <div class="container">
             <div class="footer-grid">
                 <div class="footer-col" style="grid-column: span 1.5;">
-                    <a href="#" class="footer-logo">01 <span>EXPRESS</span></a>
-                    <p class="footer-desc">Sua referência irreversível em entregas rápidas na Bahia. Conectando pessoas e negócios na velocidade da luz.</p>
+                    <a href="#" class="footer-logo"
+                        style="display:flex; justify-content:flex-start; margin-bottom:16px; text-decoration: none;">
+                        <img src="./logo.png" alt="01 Entregas EXPRESS Logo"
+                            style="height: 100px; width: auto; object-fit: contain;"
+                            onerror="this.style.display='none'; this.nextElementSibling.style.display='inline-block';">
+                        <span style="display:none; font-size: 1.8rem; font-weight: 800;">01 <span
+                                style="color: var(--brand-primary);">EXPRESS</span></span>
+                    </a>
+                    <p class="footer-desc">Sua referência irreversível em entregas rápidas na Bahia. Conectando pessoas
+                        e negócios na velocidade da luz.</p>
                     <div class="social-links">
                         <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
                         <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
@@ -1330,7 +1540,8 @@
                 <div class="footer-col">
                     <h4>Contato Direto</h4>
                     <ul class="footer-links">
-                        <li><i class="fas fa-map-marker-alt" style="margin-right: 8px;"></i> Av. Principal, 1000 - Irecê/BA</li>
+                        <li><i class="fas fa-map-marker-alt" style="margin-right: 8px;"></i> Av. Principal, 1000 -
+                            Irecê/BA</li>
                         <li><i class="fab fa-whatsapp" style="margin-right: 8px;"></i> (74) 99999-0101</li>
                         <li><i class="far fa-envelope" style="margin-right: 8px;"></i> contato@01express.com.br</li>
                     </ul>
@@ -1357,7 +1568,7 @@
     <!-- Scripts -->
     <script>
         document.addEventListener('DOMContentLoaded', () => {
-            
+
             // 1. Header Scroll Effect
             const header = document.getElementById('header');
             window.addEventListener('scroll', () => {
@@ -1379,12 +1590,12 @@
                 entries.forEach(entry => {
                     if (entry.isIntersecting) {
                         entry.target.classList.add('visible');
-                        
+
                         // If it's the timeline section, trigger the progress bar
-                        if(entry.target.querySelector('.timeline-wrapper')) {
+                        if (entry.target.querySelector('.timeline-wrapper')) {
                             animateTimeline();
                         }
-                        
+
                         observer.unobserve(entry.target);
                     }
                 });
@@ -1399,7 +1610,7 @@
                 const steps = document.querySelectorAll('.timeline-step');
                 const progressWidths = ['0%', '33%', '66%', '100%'];
                 const progressBar = document.getElementById('tl-progress');
-                
+
                 steps.forEach((step, index) => {
                     setTimeout(() => {
                         step.classList.add('active');
@@ -1411,12 +1622,12 @@
             // 4. Parallax Effect for floating elements based on mouse move in Hero
             const hero = document.querySelector('.hero');
             const floatingElements = document.querySelectorAll('.floating-element');
-            
-            if(hero && window.innerWidth > 1024) {
+
+            if (hero && window.innerWidth > 1024) {
                 hero.addEventListener('mousemove', (e) => {
                     const x = (e.clientX / window.innerWidth - 0.5) * 20;
                     const y = (e.clientY / window.innerHeight - 0.5) * 20;
-                    
+
                     floatingElements[0].style.transform = `translate(${x}px, ${y}px)`;
                     floatingElements[1].style.transform = `translate(${-x}px, ${-y}px)`;
                 });
@@ -1425,9 +1636,9 @@
             // 5. Map Parallax on Scroll
             const mapArea = document.getElementById('map-area');
             window.addEventListener('scroll', () => {
-                if(mapArea) {
+                if (mapArea) {
                     const rect = mapArea.getBoundingClientRect();
-                    if(rect.top < window.innerHeight && rect.bottom > 0) {
+                    if (rect.top < window.innerHeight && rect.bottom > 0) {
                         const yVal = (rect.top / window.innerHeight) * 50;
                         mapArea.style.backgroundPosition = `center ${yVal}px`;
                     }
@@ -1436,4 +1647,5 @@
         });
     </script>
 </body>
+
 </html>
